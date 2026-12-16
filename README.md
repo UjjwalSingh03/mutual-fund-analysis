@@ -1,4 +1,4 @@
-# 📈 Bluestock Mutual Fund Analytics Capstone Project
+# 📈 Mutual Fund Analytics Capstone Project
 
 ## Project Overview
 
