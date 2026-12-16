@@ -367,6 +367,6 @@ streamlit run B2_streamlit_app.py
 
 **Ujjwal Singh**
 
-Bluestock Mutual Fund Analytics Capstone Project
+Mutual Fund Analytics Capstone Project
 
 2026
